@@ -1,0 +1,278 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>دليلك لتعلم الفرونت إند + نصائح للتعامل مع العملاء</title>
+	<link rel="icon" type="image/x-icon" href="../animal.ico">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f3f3f3;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      direction: rtl;
+    }
+
+    header {
+      background: linear-gradient(90deg, #3498db, #2575fc);
+      color: white;
+      text-align: center;
+      padding: 25px 10px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 26px;
+    }
+    header p {
+      margin: 8px 0 0 0;
+      font-size: 16px;
+      opacity: 0.9;
+    }
+
+    .nav-buttons {
+      text-align: center;
+      margin: 30px 0;
+    }
+    .nav-buttons a {
+      background: #3498db;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 6px;
+      margin: 5px;
+      text-decoration: none;
+      display: inline-block;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .nav-buttons a:hover {
+      background: #2ecc71;
+      transform: scale(1.05);
+    }
+
+    h2 {
+      color: #3498db;
+      margin-top: 40px;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #3498db;
+      padding-bottom: 5px;
+    }
+    ul {
+      background: #fff;
+      padding: 15px 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px #ccc;
+      margin-bottom: 30px;
+      list-style-type: disc;
+      list-style-position: inside;
+    }
+    li {
+      margin-bottom: 10px;
+      font-size: 1.05em;
+    }
+    a {
+      color: #e74c3c;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .tip {
+      background: #dff0d8;
+      padding: 15px 20px;
+      border-radius: 5px;
+      margin: 20px 0 30px 0;
+      font-size: 1.1em;
+      color: #3c763d;
+      box-shadow: 0 0 6px #b2dba1;
+    }
+    .section {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 0 12px rgba(0,0,0,0.1);
+      padding: 25px 30px;
+      margin-bottom: 40px;
+    }
+    p {
+      margin: 14px 0;
+      font-size: 1.1em;
+    }
+    .message {
+      background: #ecf0f1;
+      border-left: 6px solid #2980b9;
+      padding: 15px 20px;
+      margin: 15px 0 25px 0;
+      border-radius: 8px;
+      white-space: pre-wrap;
+      font-family: 'Courier New', Courier, monospace;
+      color: #34495e;
+      font-size: 1.05em;
+    }
+
+    footer {
+      text-align: center;
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      margin-top: 40px;
+      border-radius: 8px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    }
+    footer a {
+      color: #1abc9c;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* 🎯 استجابة للموبايل */
+    @media (max-width: 600px) {
+      body {
+        padding: 10px;
+      }
+      h1 {
+        font-size: 20px;
+      }
+      .section {
+        padding: 15px;
+      }
+      ul {
+        padding: 10px;
+      }
+      .nav-buttons a {
+        padding: 8px 12px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌐 دليلك لتعلم Front-End</h1>
+    <p>من إعداد: جمال – مصمم ومطور واجهات</p>
+  </header>
+
+  <div class="nav-buttons">
+    <a href="#learn">قسم التعلم</a>
+    <a href="#clients">قسم التعامل مع العملاء</a>
+  </div>
+
+  <!-- قسم تعلم الفرونت إند -->
+  <div id="learn" class="section">
+    <div class="tip">💡 نصيحة: البداية السهلة أحسن من الكمال اللي مش بييجي!</div>
+
+    <h2>1. يعني إيه Front-End؟</h2>
+    <p>الفرونت إند هو كل اللي بتشوفه قدامك في المواقع والتطبيقات: الألوان، الأزرار، الصور، الخطوط... إلخ.</p>
+
+    <h2>2. تتعلم إيه الأول؟</h2>
+    <ul>
+      <li>📘 <strong>HTML</strong>: الهيكل بتاع الموقع (زي عظام الجسم).</li>
+      <li>🎨 <strong>CSS</strong>: التجميل والتنسيق (زي اللبس والشكل).</li>
+      <li>⚙️ <strong>JavaScript</strong>: الحركة والتفاعل (زي العقل اللي بيشغل كل حاجة).</li>
+    </ul>
+
+    <h2>3. مصادر تبدأ منها (ممتازة وسهلة)</h2>
+    <ul>
+      <li><a href="https://developer.mozilla.org/ar/docs/Web/HTML" target="_blank">HTML - MDN</a></li>
+      <li><a href="https://www.youtube.com/@ElzeroWebSchool" target="_blank">قناة الزيرو - يوتيوب</a></li>
+      <li><a href="https://codeacademy.com/" target="_blank">Codeacademy (بالإنجليزي)</a></li>
+      <li><a href="https://www.freecodecamp.org/" target="_blank">FreeCodeCamp (تمارين عملية)</a></li>
+    </ul>
+
+    <h2>4. أدوات تساعدك</h2>
+    <ul>
+      <li><a href="https://codepen.io/" target="_blank">CodePen</a>: جرّب الكود مباشرة بدون برامج.</li>
+      <li><a href="https://jsfiddle.net/" target="_blank">JSFiddle</a>: محرر HTML/CSS/JS بسيط أونلاين.</li>
+      <li><a href="https://coolors.co/" target="_blank">Coolors</a>: لاختيار ألوان متناسقة.</li>
+      <li><a href="https://fonts.google.com/" target="_blank">Google Fonts</a>: خطوط للمواقع بسهولة.</li>
+    </ul>
+
+    <h2>5. نصائح ليك من أخوك الكبير:</h2>
+    <ul>
+      <li>ابدأ صغير، وكمّل كل يوم شوية.</li>
+      <li>جرّب بيدك بدل ما تتفرج بس.</li>
+      <li>خد أمثلة من مواقع حقيقية وحاول تقلدها.</li>
+      <li>اسأل كتير، مفيش سؤال غبي.</li>
+      <li>اعمل مشاريع صغيرة حتى لو بسيطة.</li>
+      <li>خليك صبور، الكود مش سحر، هو تدريب.</li>
+    </ul>
+
+    <div class="tip">🚀 أنت بدأت بدري، وده شيء جامد جدًا! استمر وافتكر: التعلم رحلة مش سباق.</div>
+  </div>
+
+  <!-- قسم التعامل مع العملاء -->
+  <div id="clients" class="section">
+    <h2>نموذج نصائح ورسائل للتعامل مع العملاء</h2>
+
+    <h3>1. التعامل مع العميل المحترم</h3>
+    <p>رسالة بداية لطيفة ومحترمة توضح اهتمامك وحرصك على وضوح التفاصيل:</p>
+    <div class="message">
+أهلاً أستاذ/أستاذة [الاسم]،  
+شكرًا على ثقتك، ويشرفني أشتغل على مشروعك.  
+قبل ما نبدأ، هشرحلك كل حاجة بالتفصيل عشان تبقى الصورة واضحة ومفيش مفاجآت ❤️
+    </div>
+
+    <h3>2. التعامل مع عميل غضبان أو مش محترم</h3>
+    <p>حافظ على هدوئك، وحط حدود واضحة بأسلوب محترم:</p>
+
+    <p><strong>للعميل المضغوط والغاضب:</strong></p>
+    <div class="message">
+أنا مقدّر إنك مضغوط وعايز شغلك يمشي بأفضل شكل، وده هدفي كمان.  
+لكن يهمني نكمل الكلام باحترام متبادل عشان نقدر نوصل لحل ونتفق بطريقة تريحنا إحنا الاتنين.  
+لو في حاجة مزعلاك تحديدًا، قولي عليها وهحلها بأسرع وقت.
+    </div>
+
+    <p><strong>لو العميل بيتجاوز أو بيشتم:</strong></p>
+    <div class="message">
+آسف، لكن مش هقدر أكمّل الشغل بالطريقة دي.  
+احنا شُركاء في الشغل، مش خصوم.  
+لو تحب نكمل بشكل محترم، أنا جاهز.  
+غير كده، نقدر ننهي الاتفاق بدون أي مشاكل.
+    </div>
+
+    <h3>3. توضيح الاستضافة داخل السعر</h3>
+    <div class="message">
+السعر اللي اتفقنا عليه شامل استضافة لمدة [سنة مثلاً]، وده معناه إنك مش هتدفع حاجة إضافية للاستضافة لحد [تاريخ الانتهاء].  
+بعد كده ممكن نعمل تجديد حسب ما تحب، أو نساعدك تنقل لاستضافة تانية باسمك.
+    </div>
+
+    <h3>4. توضيح الاستضافة خارج السعر</h3>
+    <div class="message">
+السعر اللي اتكلمنا فيه خاص بتصميم وبرمجة الموقع فقط.  
+الاستضافة والدومين بيكونوا مدفوعين بشكل منفصل من خلال شركة زي [Hostinger أو غيره]، وهساعدك في حجزهم لو حبيت.  
+وده أفضل كمان عشان تفضل دايمًا متحكم في موقعك واستضافتك.
+    </div>
+
+    <h3>5. أمثلة مختصرة لمواقف العملاء</h3>
+    <p><strong>لو العميل قال: "إزاي السعر ده عالي؟"</strong></p>
+    <div class="message">
+السعر مبني على شغل بيتم من الصفر، ووقت ومجهود في التصميم والتطوير + دعم فني.  
+لو تحب نقلل الميزانية، ممكن نشتغل على قالب جاهز مثلاً، أو نخرج الاستضافة برا السعر.
+    </div>
+    <p><strong>لو العميل سأل: "هل الاستضافة متضمنة؟"</strong></p>
+    <div class="message">
+- آه، السعر يشمل استضافة لمدة سنة. بعد السنة ممكن نعمل تجديد أو تنقلها على حسابك الشخصي حسب رغبتك.  
+
+أو  
+
+- لا، الاستضافة مش متضمنة، لكن هساعدك تحجزها بخطوات بسيطة، وبتكون باسمك وتحت تحكمك الكامل.
+    </div>
+
+    <h3>6. نصيحة أخيرة</h3>
+    <p>خلي نبرة كلامك دايمًا هادية ومحترمة، بس واضحة ومحددة. الناس بتحترم اللي عنده حدود، وده يخليك تبان محترف حتى لو عندك 14 سنة — وده بحد ذاته إنجاز 🔥</p>
+  </div>
+
+  <footer>
+    <p>لو الصفحة فادتك ❤️ شاركني رأيك أو سؤالك على 
+      <a href="mailto:gamaldesign@example.com">gamaldesign@example.com</a>
+    </p>
+    <p>© 2025 Gamal Design Studio</p>
+  </footer>
+
+</body>
+</html>
